@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Preconnect to external domains for better performance -->
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+
+    <!-- Favicons (early in head so tab icon shows immediately) -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="48x48 32x32 16x16" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
+
+    <!-- PRIMARY META -->
+    <title>Free JSON Viewer & Tree | Visualize JSON Data Online</title>
+    <meta name="description" content="Visualize JSON data as an interactive tree. Expand, collapse, search, and navigate nested structures. 100% free, no signup, works in your browser." />
+    <meta name="keywords" content="json viewer, json tree, json visualizer, json explorer, json tree viewer, view json online, json navigator, json structure viewer" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://free-json-viewer.codama.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Free JSON Viewer & Tree | Visualize JSON Data Online" />
+    <meta property="og:description" content="Visualize JSON data as an interactive tree. Expand, collapse, search, and navigate nested structures. 100% free, no signup required." />
+    <meta property="og:url" content="https://free-json-viewer.codama.dev/" />
+    <meta property="og:site_name" content="Free JSON Viewer & Tree" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Free JSON Viewer & Tree | Visualize JSON Data Online" />
+    <meta name="twitter:description" content="Visualize JSON data as an interactive tree. Expand, collapse, search, and navigate nested structures. 100% free, no signup required." />
+
+    <!-- JSON-LD structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Free JSON Viewer & Tree",
+        "description": "Visualize JSON data as an interactive tree. Expand, collapse, search, and navigate nested structures. 100% free, no signup, works in your browser.",
+        "url": "https://free-json-viewer.codama.dev/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Interactive collapsible JSON tree view",
+          "Search and filter within JSON",
+          "Path display for selected nodes",
+          "Syntax-highlighted JSON input",
+          "No registration, no limits, works in browser"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

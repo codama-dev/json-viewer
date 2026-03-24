@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://free-json-viewer.codama.dev/sitemap.xml
